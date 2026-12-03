@@ -9,3 +9,7 @@ def test_single_grade():
 def test_empty_list():
     # Rule for this lab: an empty list returns 0
     assert average([]) == 0
+
+# Test case for float values
+def test_decimal_grades():
+    assert average([85.5, 90.5]) == 88.0
